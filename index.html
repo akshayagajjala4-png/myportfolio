@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPortfolio | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">Loading</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Dev<span class="logo-accent">/</span><span class="logo-bracket">&gt;</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Available for Work
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">Full Stack</span>
+        <span class="title-line accent">Developer.</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Crafting fast, beautiful, and scalable web applications<br>
+        with <strong>PHP · MySQL · JS · HTML · CSS</strong>
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn-primary">
+          View My Work <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-count="12">0</span>+
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="7">0</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="100">0</span>%
+          <span class="stat-label">Dedication</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-tag reveal">Who I Am</div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-card">
+            <div class="card-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-inner">
+                <i class="fas fa-code"></i>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="info-row">
+                <i class="fas fa-map-marker-alt"></i> Hyderabad, India
+              </div>
+              <div class="info-row">
+                <i class="fas fa-graduation-cap"></i> ApexPlanet Software
+              </div>
+              <div class="info-row">
+                <i class="fas fa-briefcase"></i> Open to Opportunities
+              </div>
+            </div>
+          </div>
+          <div class="about-float-card">
+            <i class="fab fa-github"></i>
+            <span>10+ Commits</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h2 class="section-title">Building the Web,<br><em>One Line at a Time</em></h2>
+          <p>I'm a passionate full-stack developer currently mastering modern web technologies at ApexPlanet Software. I love turning complex problems into simple, elegant solutions.</p>
+          <p>My approach combines clean code architecture with intuitive UI design — creating experiences that are both functional and delightful.</p>
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Clean Coder</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Team Player</span>
+          </div>
+          <a href="#contact" class="btn-primary">
+            Get In Touch <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-tag reveal">What I Know</div>
+      <h2 class="section-title center reveal">My Tech Stack</h2>
+      <p class="section-sub reveal">Technologies I work with to build modern web applications</p>
+
+      <div class="skills-grid reveal">
+
+        <div class="skill-item" data-skill="HTML5" data-level="90">
+          <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">HTML5</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:90%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-skill="CSS3" data-level="85">
+          <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">CSS3</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-skill="JavaScript" data-level="80">
+          <div class="skill-icon js"><i class="fab fa-js-square"></i></div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:80%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-skill="PHP" data-level="75">
+          <div class="skill-icon php"><i class="fab fa-php"></i></div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">PHP</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-skill="MySQL" data-level="75">
+          <div class="skill-icon mysql"><i class="fas fa-database"></i></div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">MySQL</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-skill="Git" data-level="70">
+          <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Git & GitHub</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:70%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-tag reveal">What I've Built</div>
+      <h2 class="section-title center reveal">Featured Projects</h2>
+      <p class="section-sub reveal">A selection of my recent work</p>
+
+      <div class="projects-grid reveal">
+
+        <div class="project-card featured">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-user-circle"></i></div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Personal Portfolio</h3>
+          <p class="project-desc">A fully responsive personal portfolio website with smooth animations, contact form, and modern UI design.</p>
+          <div class="project-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fab fa-github"></i></a>
+              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">PHP Shop</h3>
+          <p class="project-desc">Dynamic e-commerce prototype with PHP backend, MySQL database, product listing, and cart functionality.</p>
+          <div class="project-stack">
+            <span>PHP</span><span>MySQL</span><span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-tasks"></i></div>
+            <div class="project-links">
+              <a href="#" class="proj-link"><i class="fab fa-github"></i></a>
+              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Task Manager</h3>
+          <p class="project-desc">A CRUD-based task management app with drag-and-drop, priority labels, and localStorage persistence.</p>
+          <div class="project-stack">
+            <span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-tag reveal">Get In Touch</div>
+      <h2 class="section-title center reveal">Let's Work Together</h2>
+      <p class="section-sub reveal">Have a project in mind? I'd love to hear about it.</p>
+
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="ci-label">Email</span>
+              <span class="ci-value">hello@yourname.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="ci-label">Phone</span>
+              <span class="ci-value">+91 9000000000</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="ci-label">Location</span>
+              <span class="ci-value">Hyderabad, India</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" action="form.php" method="POST" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off">
+              <span class="field-error" id="nameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com">
+              <span class="field-error" id="emailErr"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+            <span class="field-error" id="subjectErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+            <span class="field-error" id="messageErr"></span>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loader" style="display:none"><i class="fas fa-circle-notch fa-spin"></i></span>
+            <i class="fas fa-paper-plane btn-icon"></i>
+          </button>
+          <div id="formMsg" class="form-message"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <a href="#hero" class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Dev<span class="logo-accent">/</span><span class="logo-bracket">&gt;</span>
+      </a>
+      <p class="footer-text">Built with ❤️ using HTML, CSS, JS & PHP</p>
+      <p class="footer-copy">© 2026 MyPortfolio. All rights reserved.</p>
+    </div>
+    <a href="#hero" class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
